@@ -5,7 +5,7 @@ This guide covers each included subtopic with its explanation, design/use cases,
 
 ## Contents
 
-- [Architecture and Service Boundaries](Microservices/Architecture%20%26%%20Service-Bounaries.md)
+- [Architecture and Service Boundaries](Microservices/Architecture%20%26%20Service-Bounaries.md)
 
 - [API Gateway and Discovery](Microservices/API-Gateway%20%26%20Discovery.md)
 
@@ -17,7 +17,7 @@ This guide covers each included subtopic with its explanation, design/use cases,
 
 - [Observability](Microservices/Observability.md)
 
-- [Deployment and Kubernetes](Deployment%20%26%20Kubernetes.md)
+- [Deployment and Kubernetes](Microservices/Deployment%20%26%20Kubernetes.md)
 
 
 ## Detailed study notes
