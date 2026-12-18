@@ -1,6 +1,6 @@
 # Software Engineering Interview Preparation README Collection
 
-This package was drafted from the concept names visible in the current ChatGPT browser context: DSA, Computer Networks, Microservices and Linux. The referenced README attachment and the full ChatGPT conversation were not accessible; this is a substantial original study collection, **not a verbatim transcription or claim of complete coverage of that conversation**.
+This package was drafted for the quick go through of different before attending any interviews. 
 
 **Primary programming language:** Java for DSA.
 
