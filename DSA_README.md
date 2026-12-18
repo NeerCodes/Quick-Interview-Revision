@@ -19,7 +19,7 @@ This guide covers each included subtopic with its explanation, design/use cases,
 
 - [Stacks and Queues](DSA/Stacks%20%26%20Queues.md)
 
-- [Trees and Binary Search Trees](DSA/Trees%20%26%%20Binary%20Search%20Trees.md)
+- [Trees and Binary Search Trees](DSA/Trees%20%26%20Binary%20Search%20Trees.md)
 
 - [Graphs](DSA/Graphs.md)
 
