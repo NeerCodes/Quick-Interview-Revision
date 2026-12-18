@@ -54,7 +54,7 @@ This package was drafted from the concept names visible in the current ChatGPT b
 
 - [API Gateway and Discovery](Microservices/API-Gateway%20%26%20Discovery.md)
 
-- [Synchronous and Asynchronous Communication](Microservices/Synchronous%20%26%20Asynchronous-Communication.md)
+- [Synchronous and Asynchronous Communication](Microservices/Synchronous%20%26%20Asynchronous-communication.md)
 
 - [Resilience Patterns](Microservices/Resilience-Patterns.md)
 
