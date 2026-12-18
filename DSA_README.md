@@ -5,29 +5,29 @@ This guide covers each included subtopic with its explanation, design/use cases,
 
 ## Contents
 
-- [Arrays and Strings](arrays-and-strings.md)
+- [Arrays and Strings](DSA/Arrays%20%26%20Strings.md)
 
-- [Hash Maps and Sets](hash-maps-and-sets.md)
+- [Hash Maps and Sets](DSA/Hash%20maps%20%26%20Sets.md)
 
-- [Two Pointers](two-pointers.md)
+- [Two Pointers](DSA/Two%20Pointers.md)
 
-- [Sliding Window](sliding-window.md)
+- [Sliding Window](DSA/Sliding%20Window.md)
 
-- [Binary Search](binary-search.md)
+- [Binary Search](DSA/Binary-Search.md)
 
-- [Linked Lists](linked-lists.md)
+- [Linked Lists](DSA/Linked%20Lists.md)
 
-- [Stacks and Queues](stacks-and-queues.md)
+- [Stacks and Queues](DSA/Stacks%20%26%20Queues.md)
 
-- [Trees and Binary Search Trees](trees-and-binary-search-trees.md)
+- [Trees and Binary Search Trees](DSA/Trees%20%26%%20Binary%20Search%20Trees.md)
 
-- [Graphs](graphs.md)
+- [Graphs](DSA/Graphs.md)
 
-- [Heaps and Priority Queues](heaps-and-priority-queues.md)
+- [Heaps and Priority Queues](DSA/Heaps%20%26%20Priority%20Queues.md)
 
-- [Dynamic Programming](dynamic-programming.md)
+- [Dynamic Programming](DSA/Dynamic-Programming.md)
 
-- [Recursion and Backtracking](recursion-and-backtracking.md)
+- [Recursion and Backtracking](DSA/Recursion%20%26%20Backtracking.md)
 
 
 ## Detailed study notes
