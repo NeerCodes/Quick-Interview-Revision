@@ -13,11 +13,11 @@ This guide covers each included subtopic with its explanation, design/use cases,
 
 - [Pipes Redirection and Text](Linux/Pipes-Redirection%20%26%20Text.md)
 
-- [Services and Logs](Linux/Services%2026%20Logs.md)
+- [Services and Logs](Linux/Services%20%26%20Logs.md)
 
 - [Networking and Troubleshooting](Linux/Networking%20%26%20Troubleshooting.md)
 
-- [Bash Automation](Linux/Bash%20%Automation.md)
+- [Bash Automation](Linux/Bash%20Automation.md)
 
 
 ## Detailed study notes
