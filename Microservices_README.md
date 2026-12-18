@@ -5,19 +5,19 @@ This guide covers each included subtopic with its explanation, design/use cases,
 
 ## Contents
 
-- [Architecture and Service Boundaries](architecture-and-service-boundaries.md)
+- [Architecture and Service Boundaries](Microservices/Architecture%20%26%%20Service-Bounaries.md)
 
-- [API Gateway and Discovery](api-gateway-and-discovery.md)
+- [API Gateway and Discovery](Microservices/API-Gateway%20%26%20Discovery.md)
 
-- [Synchronous and Asynchronous Communication](synchronous-and-asynchronous-communication.md)
+- [Synchronous and Asynchronous Communication](Microservices/Synchronous%20%26%20Asynchronous-communication.md)
 
-- [Resilience Patterns](resilience-patterns.md)
+- [Resilience Patterns](Microservices/Resilience-Patterns.md)
 
-- [Data Ownership and Sagas](data-ownership-and-sagas.md)
+- [Data Ownership and Sagas](Microservices/Data-Ownership%20%26%20Sagas.md)
 
-- [Observability](observability.md)
+- [Observability](Microservices/Observability.md)
 
-- [Deployment and Kubernetes](deployment-and-kubernetes.md)
+- [Deployment and Kubernetes](Deployment%20%26%20Kubernetes.md)
 
 
 ## Detailed study notes
