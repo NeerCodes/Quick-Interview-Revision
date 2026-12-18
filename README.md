@@ -50,33 +50,33 @@ This package was drafted from the concept names visible in the current ChatGPT b
 
 ### Microservices
 
-- [Architecture and Service Boundaries](Microservices/Architecture%20and%20Service%20Boundaries.md)
+- [Architecture and Service Boundaries](Microservices/Architecture%20%26%20Service-Boundaries.md)
 
-- [API Gateway and Discovery](Microservices/API%20Gateway%20and%20Discovery.md)
+- [API Gateway and Discovery](Microservices/API-Gateway%20%26%20Discovery.md)
 
-- [Synchronous and Asynchronous Communication](Microservices/Synchronous%20and%20Asynchronous%20Communication.md)
+- [Synchronous and Asynchronous Communication](Microservices/Synchronous%20%26%20Asynchronous-Communication.md)
 
-- [Resilience Patterns](Microservices/Resilience%20Patterns.md)
+- [Resilience Patterns](Microservices/Resilience-Patterns.md)
 
-- [Data Ownership and Sagas](Microservices/Data%20Ownership%20and%20Sagas.md)
+- [Data Ownership and Sagas](Microservices/Data-Ownership%20%26%20Sagas.md)
 
 - [Observability](Microservices/Observability.md)
 
-- [Deployment and Kubernetes](Microservices/Deployment%20and%20Kubernetes.md)
+- [Deployment and Kubernetes](Microservices/Deployment%20%26%20Kubernetes.md)
 
 ### Linux
 
-- [Shell and Filesystem](Linux/Shell%20and%20Filesystem.md)
+- [Shell and Filesystem](Linux/Shell%20%26%20Filesystem.md)
 
-- [Permissions and Ownership](Linux/Permissions%20and%20Ownership.md)
+- [Permissions and Ownership](Linux/Permissions%20%26%20Ownership.md)
 
-- [Processes and Signals](Linux/Processes%20and%20Signals.md)
+- [Processes and Signals](Linux/Processes%20%26%20Signals.md)
 
-- [Pipes Redirection and Text](Linux/Pipes%20Redirection%20and%20Text.md)
+- [Pipes Redirection and Text](Linux/Pipes-Redirection%20%26%20Text.md)
 
-- [Services and Logs](Linux/Services%20and%20Logs.md)
+- [Services and Logs](Linux/Services%20%26%20Logs.md)
 
-- [Networking and Troubleshooting](Linux/Networking%20and%20Troubleshooting.md)
+- [Networking and Troubleshooting](Linux/Networking%20%26%20Troubleshooting.md)
 
 - [Bash Automation](Linux/Bash%20Automation.md)
 
