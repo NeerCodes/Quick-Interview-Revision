@@ -5,19 +5,19 @@ This guide covers each included subtopic with its explanation, design/use cases,
 
 ## Contents
 
-- [Shell and Filesystem](shell-and-filesystem.md)
+- [Shell and Filesystem](Linux/Shell%20%26%20Filesystem.md)
 
-- [Permissions and Ownership](permissions-and-ownership.md)
+- [Permissions and Ownership](Linux/Permissions%20%26%20Ownership.md)
 
-- [Processes and Signals](processes-and-signals.md)
+- [Processes and Signals](Linux/Processes%20%26%20Signals.md)
 
-- [Pipes Redirection and Text](pipes-redirection-and-text.md)
+- [Pipes Redirection and Text](Linux/Pipes-Redirection%20%26%20Text.md)
 
-- [Services and Logs](services-and-logs.md)
+- [Services and Logs](Linux/Services%2026%20Logs.md)
 
-- [Networking and Troubleshooting](networking-and-troubleshooting.md)
+- [Networking and Troubleshooting](Linux/Networking%20%26%20Troubleshooting.md)
 
-- [Bash Automation](bash-automation.md)
+- [Bash Automation](Linux/Bash%20%Automation.md)
 
 
 ## Detailed study notes
