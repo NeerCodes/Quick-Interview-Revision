@@ -9,15 +9,15 @@ This guide covers each included subtopic with its explanation, design/use cases,
 
 - [IP Addressing and Subnets](Computer_Networks/IP-Addressing%20%26%20Subnets.md)
 
-- [TCP and UDP](tcp-and-udp.md)
+- [TCP and UDP](Computer_Networks/TCP%20%26%20UDP.md)
 
-- [DNS](dns.md)
+- [DNS](Computer_Networks/DNS.md)
 
-- [HTTP and HTTPS](http-and-https.md)
+- [HTTP and HTTPS](Computer_Networks/HTTP%20%26%20HTTPS.md)
 
-- [Routing NAT and Firewalls](routing-nat-and-firewalls.md)
+- [Routing NAT and Firewalls](Computer_Networks/Routing-Nat%20%26%20Firewalls.md)
 
-- [TLS and Certificates](tls-and-certificates.md)
+- [TLS and Certificates](Computer_Networks/TLS%20%26%20Certificates.md)
 
 
 ## Detailed study notes
