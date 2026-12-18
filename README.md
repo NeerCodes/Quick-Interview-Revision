@@ -8,77 +8,77 @@ This package was drafted from the concept names visible in the current ChatGPT b
 
 ### DSA
 
-- [Arrays and Strings](DSA/)
+- [Arrays and Strings](DSA/Arrays%20%26%20Strings.md)
 
-- [Hash Maps and Sets](DSA/)
+- [Hash Maps and Sets](DSA/Hash%20maps%20%26%20Sets.md)
 
-- [Two Pointers](DSA/)
+- [Two Pointers](DSA/Two%20Pointers.md)
 
-- [Sliding Window](DSA/)
+- [Sliding Window](DSA/Sliding%20Window.md)
 
-- [Binary Search](DSA/)
+- [Binary Search](DSA/Binary-Search.md)
 
-- [Linked Lists](DSA/)
+- [Linked Lists](DSA/Linked%20Lists.md)
 
-- [Stacks and Queues](DSA/)
+- [Stacks and Queues](DSA/Stacks%20%26%20Queues.md)
 
-- [Trees and Binary Search Trees](DSA/)
+- [Trees and Binary Search Trees](DSA/Trees%20%26%20Binary%20Search%20Trees.md)
 
-- [Graphs](DSA/)
+- [Graphs](DSA/Graphs.md)
 
-- [Heaps and Priority Queues](DSA/)
+- [Heaps and Priority Queues](DSA/Heaps%20%26%20Priority%20Queues.md)
 
-- [Dynamic Programming](DSA/)
+- [Dynamic Programming](DSA/Dynamic-Programming.md)
 
-- [Recursion and Backtracking](DSA/)
+- [Recursion and Backtracking](DSA/Recursion%20%26%20Backtracking.md)
 
 ### Computer Networks
 
-- [OSI and TCP IP Models](Computer_Networks/)
+- [OSI and TCP IP Models](Computer_Networks/OSI%20%26%20TCP-IP-models.md)
 
-- [IP Addressing and Subnets](Computer_Networks/)
+- [IP Addressing and Subnets](Computer_Networks/IP-Addressing%20%26%20Subnets.md)
 
-- [TCP and UDP](Computer_Networks/)
+- [TCP and UDP](Computer_Networks/TCP%20%26%20UDP.md)
 
-- [DNS](Computer_Networks/)
+- [DNS](Computer_Networks/DNS.md)
 
-- [HTTP and HTTPS](Computer_Networks/)
+- [HTTP and HTTPS](Computer_Networks/HTTP%20%26%20HTTPS.md)
 
-- [Routing NAT and Firewalls](Computer_Networks/)
+- [Routing NAT and Firewalls](Computer_Networks/Routing-Nat%20%26%20Firewalls.md)
 
-- [TLS and Certificates](Computer_Networks/)
+- [TLS and Certificates](Computer_Networks/TLS%20%26%20Certificates.md)
 
 ### Microservices
 
-- [Architecture and Service Boundaries](Microservices/)
+- [Architecture and Service Boundaries](Microservices/Architecture%20and%20Service%20Boundaries.md)
 
-- [API Gateway and Discovery](Microservices/)
+- [API Gateway and Discovery](Microservices/API%20Gateway%20and%20Discovery.md)
 
-- [Synchronous and Asynchronous Communication](Microservices/)
+- [Synchronous and Asynchronous Communication](Microservices/Synchronous%20and%20Asynchronous%20Communication.md)
 
-- [Resilience Patterns](Microservices/)
+- [Resilience Patterns](Microservices/Resilience%20Patterns.md)
 
-- [Data Ownership and Sagas](Microservices/)
+- [Data Ownership and Sagas](Microservices/Data%20Ownership%20and%20Sagas.md)
 
-- [Observability](Microservices/)
+- [Observability](Microservices/Observability.md)
 
-- [Deployment and Kubernetes](Microservices/)
+- [Deployment and Kubernetes](Microservices/Deployment%20and%20Kubernetes.md)
 
 ### Linux
 
-- [Shell and Filesystem](Linux/)
+- [Shell and Filesystem](Linux/Shell%20and%20Filesystem.md)
 
-- [Permissions and Ownership](Linux/)
+- [Permissions and Ownership](Linux/Permissions%20and%20Ownership.md)
 
-- [Processes and Signals](Linux/)
+- [Processes and Signals](Linux/Processes%20and%20Signals.md)
 
-- [Pipes Redirection and Text](Linux/)
+- [Pipes Redirection and Text](Linux/Pipes%20Redirection%20and%20Text.md)
 
-- [Services and Logs](Linux/)
+- [Services and Logs](Linux/Services%20and%20Logs.md)
 
-- [Networking and Troubleshooting](Linux/)
+- [Networking and Troubleshooting](Linux/Networking%20and%20Troubleshooting.md)
 
-- [Bash Automation](Linux/)
+- [Bash Automation](Linux/Bash%20Automation.md)
 
 
 ## Interview approach
