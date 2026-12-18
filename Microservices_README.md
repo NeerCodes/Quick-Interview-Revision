@@ -5,7 +5,7 @@ This guide covers each included subtopic with its explanation, design/use cases,
 
 ## Contents
 
-- [Architecture and Service Boundaries](Microservices/Architecture%20%26%20Service-Bounaries.md)
+- [Architecture and Service Boundaries](Microservices/Architecture%20%26%20Service-Boundaries.md)
 
 - [API Gateway and Discovery](Microservices/API-Gateway%20%26%20Discovery.md)
 
