@@ -7,7 +7,7 @@ This guide covers each included subtopic with its explanation, design/use cases,
 
 - [OSI and TCP IP Models](Computer_Networks/OSI%20%26%20TCP-IP-models.md)
 
-- [IP Addressing and Subnets](ip-addressing-and-subnets.md)
+- [IP Addressing and Subnets](Computer_Networks/IP-Addressing%20%26%20Subnets.md)
 
 - [TCP and UDP](tcp-and-udp.md)
 
