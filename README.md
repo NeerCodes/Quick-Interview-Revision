@@ -8,77 +8,77 @@ This package was drafted from the concept names visible in the current ChatGPT b
 
 ### DSA
 
-- [Arrays and Strings](DSA/arrays-and-strings.md)
+- [Arrays and Strings](DSA/)
 
-- [Hash Maps and Sets](DSA/hash-maps-and-sets.md)
+- [Hash Maps and Sets](DSA/)
 
-- [Two Pointers](DSA/two-pointers.md)
+- [Two Pointers](DSA/)
 
-- [Sliding Window](DSA/sliding-window.md)
+- [Sliding Window](DSA/)
 
-- [Binary Search](DSA/binary-search.md)
+- [Binary Search](DSA/)
 
-- [Linked Lists](DSA/linked-lists.md)
+- [Linked Lists](DSA/)
 
-- [Stacks and Queues](DSA/stacks-and-queues.md)
+- [Stacks and Queues](DSA/)
 
-- [Trees and Binary Search Trees](DSA/trees-and-binary-search-trees.md)
+- [Trees and Binary Search Trees](DSA/)
 
-- [Graphs](DSA/graphs.md)
+- [Graphs](DSA/)
 
-- [Heaps and Priority Queues](DSA/heaps-and-priority-queues.md)
+- [Heaps and Priority Queues](DSA/)
 
-- [Dynamic Programming](DSA/dynamic-programming.md)
+- [Dynamic Programming](DSA/)
 
-- [Recursion and Backtracking](DSA/recursion-and-backtracking.md)
+- [Recursion and Backtracking](DSA/)
 
 ### Computer Networks
 
-- [OSI and TCP IP Models](Computer_Networks/osi-and-tcp-ip-models.md)
+- [OSI and TCP IP Models](Computer_Networks/)
 
-- [IP Addressing and Subnets](Computer_Networks/ip-addressing-and-subnets.md)
+- [IP Addressing and Subnets](Computer_Networks/)
 
-- [TCP and UDP](Computer_Networks/tcp-and-udp.md)
+- [TCP and UDP](Computer_Networks/)
 
-- [DNS](Computer_Networks/dns.md)
+- [DNS](Computer_Networks/)
 
-- [HTTP and HTTPS](Computer_Networks/http-and-https.md)
+- [HTTP and HTTPS](Computer_Networks/)
 
-- [Routing NAT and Firewalls](Computer_Networks/routing-nat-and-firewalls.md)
+- [Routing NAT and Firewalls](Computer_Networks/)
 
-- [TLS and Certificates](Computer_Networks/tls-and-certificates.md)
+- [TLS and Certificates](Computer_Networks/)
 
 ### Microservices
 
-- [Architecture and Service Boundaries](Microservices/architecture-and-service-boundaries.md)
+- [Architecture and Service Boundaries](Microservices/)
 
-- [API Gateway and Discovery](Microservices/api-gateway-and-discovery.md)
+- [API Gateway and Discovery](Microservices/)
 
-- [Synchronous and Asynchronous Communication](Microservices/synchronous-and-asynchronous-communication.md)
+- [Synchronous and Asynchronous Communication](Microservices/)
 
-- [Resilience Patterns](Microservices/resilience-patterns.md)
+- [Resilience Patterns](Microservices/)
 
-- [Data Ownership and Sagas](Microservices/data-ownership-and-sagas.md)
+- [Data Ownership and Sagas](Microservices/)
 
-- [Observability](Microservices/observability.md)
+- [Observability](Microservices/)
 
-- [Deployment and Kubernetes](Microservices/deployment-and-kubernetes.md)
+- [Deployment and Kubernetes](Microservices/)
 
 ### Linux
 
-- [Shell and Filesystem](Linux/shell-and-filesystem.md)
+- [Shell and Filesystem](Linux/)
 
-- [Permissions and Ownership](Linux/permissions-and-ownership.md)
+- [Permissions and Ownership](Linux/)
 
-- [Processes and Signals](Linux/processes-and-signals.md)
+- [Processes and Signals](Linux/)
 
-- [Pipes Redirection and Text](Linux/pipes-redirection-and-text.md)
+- [Pipes Redirection and Text](Linux/)
 
-- [Services and Logs](Linux/services-and-logs.md)
+- [Services and Logs](Linux/)
 
-- [Networking and Troubleshooting](Linux/networking-and-troubleshooting.md)
+- [Networking and Troubleshooting](Linux/)
 
-- [Bash Automation](Linux/bash-automation.md)
+- [Bash Automation](Linux/)
 
 
 ## Interview approach
@@ -91,16 +91,16 @@ This package was drafted from the concept names visible in the current ChatGPT b
 
 ## Reference resources
 
-- https://docs.oracle.com/en/java/javase/21/core/java-collections-framework.html
+- <a href="https://docs.oracle.com/en/java/javase/21/core/java-collections-framework.html" target="_blank" rel="noopener noreferrer" title="https://docs.oracle.com/en/java/javase/21/core/java-collections-framework.html" class="fai-ChatInputEntity__text ___6erqso0 fyind8e f1tx3yz7 f1deo86v f1eh06m1 f1iescvh">https://docs.oracle.com/en/java/javase/21/core/java-collections-framework.html</a>
 
-- https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works
+- <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works" target="_blank" rel="noopener noreferrer" title="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works" class="fai-ChatInputEntity__text ___6erqso0 fyind8e f1tx3yz7 f1deo86v f1eh06m1 f1iescvh">https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works</a>
 
-- https://developer.mozilla.org/en-US/docs/Web/HTTP
+- <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP" target="_blank" rel="noopener noreferrer" title="https://developer.mozilla.org/en-US/docs/Web/HTTP" class="fai-ChatInputEntity__text ___6erqso0 fyind8e f1tx3yz7 f1deo86v f1eh06m1 f1iescvh">https://developer.mozilla.org/en-US/docs/Web/HTTP</a>
 
-- https://kubernetes.io/docs/concepts/
+- <a href="https://kubernetes.io/docs/concepts/" target="_blank" rel="noopener noreferrer" title="https://kubernetes.io/docs/concepts/" class="fai-ChatInputEntity__text ___6erqso0 fyind8e f1tx3yz7 f1deo86v f1eh06m1 f1iescvh">https://kubernetes.io/docs/concepts/</a>
 
-- https://kubernetes.io/docs/concepts/services-networking/service/
+- <a href="https://kubernetes.io/docs/concepts/services-networking/service/" target="_blank" rel="noopener noreferrer" title="https://kubernetes.io/docs/concepts/services-networking/service/" class="fai-ChatInputEntity__text ___6erqso0 fyind8e f1tx3yz7 f1deo86v f1eh06m1 f1iescvh">https://kubernetes.io/docs/concepts/services-networking/service/</a>
 
-- https://manpages.ubuntu.com/manpages/noble/man1/man.1.html
+- <a href="https://manpages.ubuntu.com/manpages/noble/man1/man.1.html" target="_blank" rel="noopener noreferrer" title="https://manpages.ubuntu.com/manpages/noble/man1/man.1.html" class="fai-ChatInputEntity__text ___6erqso0 fyind8e f1tx3yz7 f1deo86v f1eh06m1 f1iescvh">https://manpages.ubuntu.com/manpages/noble/man1/man.1.html</a>
 
-- https://www.man7.org/mtk/man-pages.html
+- <a href="https://www.man7.org/mtk/man-pages.html" target="_blank" rel="noopener noreferrer" title="https://www.man7.org/mtk/man-pages.html" class="fai-ChatInputEntity__text ___6erqso0 fyind8e f1tx3yz7 f1deo86v f1eh06m1 f1iescvh">https://www.man7.org/mtk/man-pages.html</a>
